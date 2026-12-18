@@ -135,9 +135,11 @@ References like `process.env.OPENAI_API_KEY`, `${VAR}` or `config.apiKey` are le
 python3 -m unittest discover -s tests -v
 ```
 
-## Related tool
+## Related tools
 
 - **AI Context Bundler — VS Code extension** (Free / Pro $9): https://marketplace.visualstudio.com/items?itemName=sebitlab.ai-context-bundler
+- **ChatGPT PNG Prompt Viewer** — free browser tool that reads the prompt hidden in a ChatGPT PNG (no install, no upload): https://chatgpt-png-viewer.my99lover.workers.dev
+- **2026 AI Basic Act self-check** — free 30-second web checklist for Korean businesses (Korean language): https://ai-basic-act-check.my99lover.workers.dev
 
 ## License
 
