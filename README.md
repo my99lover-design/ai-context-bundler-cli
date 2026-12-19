@@ -8,6 +8,15 @@
 > → Open VSX (Cursor / VSCodium / Windsurf): https://open-vsx.org/extension/sebitlab-ai/ai-context-bundler
 > → Pro license ($9 once — unlimited files, secret masking, compression, git change bundling): https://lovelife465.gumroad.com/l/ai-context-bundler-pro
 
+## Free vs Pro vs All-in-One Bundle
+
+| | **Free** — VS Code / Open VSX / npm CLI | **Pro** — $9 one-time | **All-in-One Bundle** — $19 (4 tools) |
+| --- | --- | --- | --- |
+| What you get | This CLI (`npx ai-context-bundler-cli`) · AI Context Bundler VS Code extension · Open VSX build | AI Context Bundler Pro: unlimited files per bundle, secret masking, compression, Git change bundling | AI Context Bundler Pro + Library Exporter for ChatGPT + SpecSnap (Figma) + SheetQuote Pro (Google Sheets) |
+| Files per bundle | CLI: unlimited · VS Code extension: 10 | unlimited | unlimited (all 4 tools) |
+| Price | $0 | $9 — code **EDGE30** → $6.30 (until Dec 22, 2026 15:45 KST) | $19 — code **EDGE30** → $13.30 (individually $39) |
+| Links | `npx ai-context-bundler-cli` · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=sebitlab.ai-context-bundler) · [Open VSX](https://open-vsx.org/extension/sebitlab-ai/ai-context-bundler) | https://lovelife465.gumroad.com/l/ai-context-bundler-pro | https://lovelife465.gumroad.com/l/ai-dev-bundle |
+
 ---
 
 Pasting files into an AI chat one by one wastes time and breaks context. This CLI turns a project folder, a list of files, or your current Git changes into a single well-structured Markdown document — file tree, per-file token estimates, fenced code blocks — and copies it to your clipboard or writes it to a file.
@@ -157,7 +166,7 @@ References like `process.env.OPENAI_API_KEY`, `${VAR}` or `config.apiKey` are le
 ## Related tools
 
 - **AI Context Bundler — VS Code extension** (Free / Pro $9): https://marketplace.visualstudio.com/items?itemName=sebitlab.ai-context-bundler · https://open-vsx.org/extension/sebitlab-ai/ai-context-bundler
-- **Python CLI (legacy, single file, Python 3.8+)**: https://github.com/my99lover-design/ai-context-bundler-cli/tree/main/legacy-python
+- **Python CLI** (same idea, Python 3.8+): https://github.com/my99lover-design/ai-context-bundler-cli
 - **ChatGPT PNG Prompt Viewer** — free browser tool that reads the prompt hidden in a ChatGPT PNG: https://chatgpt-png-viewer.my99lover.workers.dev
 - **2026 AI Basic Act self-check** — free 30-second web checklist for Korean businesses: https://ai-basic-act-check.my99lover.workers.dev
 
