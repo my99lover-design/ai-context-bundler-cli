@@ -1,0 +1,49 @@
+{
+  "name": "ai-context-bundler-cli",
+  "version": "1.0.0",
+  "description": "Bundle a folder or git diff changes into ONE clean Markdown context for ChatGPT, Claude, Cursor, Copilot and any AI chat — with token estimates and secret masking. Zero dependencies.",
+  "keywords": [
+    "ai",
+    "chatgpt",
+    "claude",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "cline",
+    "gemini",
+    "deepseek",
+    "context",
+    "prompt",
+    "token",
+    "bundle",
+    "cli",
+    "git diff",
+    "secret masking"
+  ],
+  "license": "MIT",
+  "author": "sebitlab",
+  "homepage": "https://github.com/my99lover-design/ai-context-bundler-cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/my99lover-design/ai-context-bundler-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/my99lover-design/ai-context-bundler-cli/issues"
+  },
+  "bin": {
+    "ai-context-bundler": "bin/ai-context-bundler.js"
+  },
+  "main": "lib/cli.js",
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
