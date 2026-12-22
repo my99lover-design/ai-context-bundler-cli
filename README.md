@@ -1,7 +1,7 @@
 # ai-context-bundler-cli
 
-> ⏳ **EDGE30 · D-1 — 30% off ends Dec 22, 2026 15:45 KST.** Pro $9 → **$6.30** · All-in-One Bundle $19 → **$13.30** with code `EDGE30` (auto-applied at checkout) · 30-day money-back guarantee.
-> **→ Direct checkout: [Pro $6.30](https://lovelife465.gumroad.com/l/ai-context-bundler-pro?wanted=true) · [All-in-One Bundle $13.30](https://lovelife465.gumroad.com/l/ai-dev-bundle?wanted=true)**
+**Pro $9 one-time · All-in-One Bundle $19 (4 tools) · 30-day money-back guarantee.**
+> **→ Direct checkout: [Pro $9](https://lovelife465.gumroad.com/l/ai-context-bundler-pro?wanted=true) · [All-in-One Bundle $19](https://lovelife465.gumroad.com/l/ai-dev-bundle?wanted=true)**
 
 **Bundle a folder or `git diff` changes into ONE clean Markdown context for ChatGPT, Claude, Cursor, Copilot, Windsurf, Cline, Gemini or any AI chat — API keys masked by default.**
 
@@ -9,7 +9,7 @@
 > **AI Context Bundler** is the VS Code extension version — right-click a folder or pick *Bundle Git Changes*, and paste straight into your AI chat.
 > → VS Code Marketplace (Free): https://marketplace.visualstudio.com/items?itemName=sebitlab.ai-context-bundler
 > → Open VSX (Cursor / VSCodium / Windsurf): https://open-vsx.org/extension/sebitlab-ai/ai-context-bundler
-> → Pro license ($9 once → **$6.30** with EDGE30 — unlimited files, secret masking, compression, git change bundling): https://lovelife465.gumroad.com/l/ai-context-bundler-pro?wanted=true
+> → Pro license ($9 one-time — unlimited files, secret masking, compression, git change bundling): https://lovelife465.gumroad.com/l/ai-context-bundler-pro?wanted=true
 
 ## Free vs Pro vs All-in-One Bundle
 
@@ -17,7 +17,7 @@
 | --- | --- | --- | --- |
 | What you get | This CLI (`npx ai-context-bundler-cli`) · AI Context Bundler VS Code extension · Open VSX build | AI Context Bundler Pro: unlimited files per bundle, secret masking, compression, Git change bundling | AI Context Bundler Pro + Library Exporter for ChatGPT + SpecSnap (Figma) + SheetQuote Pro (Google Sheets) |
 | Files per bundle | CLI: unlimited · VS Code extension: 10 | unlimited | unlimited (all 4 tools) |
-| Price | $0 | $9 — code **EDGE30** → $6.30 (until Dec 22, 2026 15:45 KST) | $19 — code **EDGE30** → $13.30 (individually $39) |
+| Price | $0 | $9 one-time | $19 one-time (individually $39) |
 | Links | `npx ai-context-bundler-cli` · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=sebitlab.ai-context-bundler) · [Open VSX](https://open-vsx.org/extension/sebitlab-ai/ai-context-bundler) | https://lovelife465.gumroad.com/l/ai-context-bundler-pro?wanted=true | https://lovelife465.gumroad.com/l/ai-dev-bundle?wanted=true |
 
 ---
